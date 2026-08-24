@@ -1,0 +1,10 @@
+spring:
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 20MB
+      max-request-size: 20MB
+cloudinary:
+  cloud-name: xuiy2o7c
+  api-key: 549811856234972
+  api-secret: GZPLN_wVoSDx_4UIAjVATjGt2fU
